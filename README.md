@@ -1,5 +1,5 @@
-# Faux frère : fichiers du jeu
+# Jeux de soirée : fichiers de mise à jour
 
-Mots et interface du jeu, téléchargés par l'appli Android Faux frère.
+Jeux, règles et écrans téléchargés par l'appli Android, et dernière version de l'appli.
 
 `jeu.txt` est généré et signé : toute modification à la main est refusée par l'appli.
